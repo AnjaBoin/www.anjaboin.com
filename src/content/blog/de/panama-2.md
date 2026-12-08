@@ -63,7 +63,7 @@ Ich war stolz auf mich und gespannt, ob diese unfreiwillige Konfrontation meine 
 
 ## Acht Wale und eine unerwartete Wasserphobie
 
-Nach dem Erfolg des Dschungelausflugs wollte ich Vincent gleich für eine zweite Exkursion chartern. Ich wollte nämlich unbedingt noch mit Walen schwimmen. Dafür fand sich eine ausgesprochen begeisterte Gruppe aus der Crew: Wir waren zu acht und wollten uns dieses Abenteuer nicht entgehen lassen. Vincent organisierte ein Boot samt Kapitän, der uns etwa drei Stunden lang aufs Meer hinausfahren sollte, um nach Walen zu suchen. Selbst konnte er diesmal nicht mitkommen. Er war mit 'irgendwelchen' geschäftlichen Angelegenheiten beschäftigt. Wir fuhren zunächst mit einer Fähre zu einer Insel, die etwa eine bis anderthalb Stunden vom Hafen Panamas entfernt lag. Dort holte uns ein Kapitän mit einem Motorboot ab. Und dann ging es hinaus auf den Ozean.
+Nach dem Erfolg des Dschungelausflugs wollte ich Vincent gleich für eine zweite Exkursion chartern. Ich wollte nämlich unbedingt noch mit Walen schwimmen. Und eine Woche später würde ich wieder in Panama sein. Dafür fand sich eine ausgesprochen begeisterte Gruppe aus der neuen Crew: Wir waren zu acht und wollten uns dieses Abenteuer nicht entgehen lassen. Vincent organisierte ein Boot samt Kapitän, der uns etwa drei Stunden lang aufs Meer hinausfahren sollte, um nach Walen zu suchen. Selbst konnte er diesmal nicht mitkommen. Er war mit 'irgendwelchen' geschäftlichen Angelegenheiten beschäftigt. Wir fuhren zunächst mit einer Fähre zu einer Insel, die etwa eine bis anderthalb Stunden vom Hafen Panamas entfernt lag. Dort holte uns ein Kapitän mit einem Motorboot ab. Und dann ging es hinaus auf den Ozean.
 
 Unser Ziel: *Wale finden.*
 
@@ -104,9 +104,8 @@ Ich musste mich allerdings erst einmal von meinem Schrecken und dem Abenteuer er
 
 Was für ein Erlebnis.
 
-Vincent hatte mir einen Dschungelbesuch mit Spinnen und Alligatoren beschert und anschließend noch eine Begegnung mit acht Buckelwalen organisiert. Wenn das keine abwechslungsreiche Urlaubsgestaltung ist! Aber eines steht fest: Ich werde nie wieder ohne Schwimmweste und Rettungsleine ins Wasser springen, um mit Walen zu schwimmen.
+Vincent hatte mir einen Dschungelbesuch mit Spinnen und Alligatoren beschert und anschließend noch eine Begegnung mit acht Buckelwalen organisiert. Wenn das keine abwechslungsreiche *Urlaubsgestaltung* ist! Entschuldigung. Ich war natürlich offiziell am Arbeiten. Also war es ein abwechslungsreiche *Arbeitsgestaltung*. Aber eines steht fest: Ich werde nie wieder ohne Schwimmweste und Rettungsleine ins Wasser springen, um mit Walen zu schwimmen.
 
 Und vielleicht vorher noch ein kleines Gespräch mit meinem persönlichen Therapeuten Vincent.
 
 
-Nebenbei habe ich später herausgefunden, dass Vincent 'Westmaas' heißt und mit **[Travelling AID](https://travellingaid.com/)** auch ein Projekt ins Leben gerufen hat, das benachteiligte Kinder in Panama unterstützt. Aus dem gestrandeten Weltreisenden ist also offenbar noch ein ziemlich engagierter Mensch geworden.

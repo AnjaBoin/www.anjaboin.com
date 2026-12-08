@@ -1,5 +1,5 @@
 ---
-title: "Een Jump in het warme water van Panama deel 2."
+title: "Een Sprong in het diepe warme Water van Panama deel 2."
 description: "Vincent de gestrande zeiler en de walvissen."
 pubDate: 2026-11-24
 image: "/images/blog/panama-2/panama-2-1.jpg"
@@ -64,14 +64,14 @@ Vincent zag mijn spinnenfobie als een persoonlijke uitdaging. Hij verzekerde me 
 Ik was daar nogal sceptisch over. Ik vond Vincent weliswaar een uitstekende zakenman en een bijzonder onderhoudende reisleider, maar niet per se een erkend deskundige op het gebied van gedragstherapie. Toch vertrouwde ik hem. En ik wilde ondanks mijn flinke angst perse de jungle in. Dus spraken we met de crew af om de volgende dag een tocht te maken.
 Ik zou nog ontdekken waar ik in hemelsnaam aan begonnen was.
 
-Vincent haalde ons in alle vroegte op in het hotel. Met een vreselijk smerig oude afgeragd busje. Hij stopte onderweg voor de eerste levensbehoeftes: koffie en een broodje. Wie weet wat we nog gingen tegenkomen. Eerst voeren we met een kano over de rivieren rond Panama. Het land heeft trouwens een nogal opmerkelijke eigenschap: Panama-Stad is een hypermoderne metropool met luxe hotels en indrukwekkende wolkenkrabbers. Maar rijd je een stukje de stad uit, dan gaat de moderne grote stad vrij abrupt over in sloppenwijken. En kort daarna sta je midden in de jungle en de diepste wildernis.
+Vincent haalde ons in alle vroegte op in het hotel. Met een vreselijk smerig oud afgeragd busje. Hij stopte onderweg voor de eerste levensbehoeftes: koffie en een broodje. Wie weet wat we nog gingen tegenkomen. Eerst voeren we met een kano over de rivieren rond Panama. Het land heeft trouwens een nogal opmerkelijke eigenschap: Panama-Stad is een hypermoderne metropool met luxe hotels en indrukwekkende wolkenkrabbers. Maar rijd je een stukje de stad uit, dan gaat de moderne grote stad vrij abrupt over in sloppenwijken. En kort daarna sta je midden in de jungle en de diepste wildernis.
 
 We hoefden dus helemaal niet zo lang te rijden en te peddelen om bij Vincents perfecte junglelocatie te komen. Onderweg legde Vincent me uitgebreid uit wat ons te wachten stond. Hij wilde ons meenemen naar een grot waarin water stond. Als we geluk hadden, had het kort daarvoor geregend en waren de meeste spinnen en alligators uit de grot gespoeld. Anders was het namelijk te gevaarlijk om erin te gaan.
 Dat was nou niet direct de informatie waarop ik had gehoopt van mijn persoonlijke angsttherapeut.
 
 ## Een bejaarde zondagswandeling met alligators
 
-Bij aankomst moest Vincent eerst de situatie verkennen en kijken hoeveel gevaarlijk en levensbedreigend ongedierte er op dat moment in de grot zat. Terloops vertelde hij nog eventjes dat alle spinnen in Panama giftig waren en dat de alligators best groot genoeg waren om een volwassen mens op te eten. Tot dan toe had zijn psychologische behandeling van mijn spinnenfobie nog niet bepaald een doorslaand effect. Vincent verdween dus in de grot. Zo'n tien minuten later kwam hij terug. Hij had ongeveer vijf grote spinnen en twee alligators gezien, die wel verder achter in de grot in het water lagen. Als we bij hem in de buurt bleven, zou hij ervoor zorgen dat we genoeg afstand hielden van de spinnen en alligators. Dan konden we de grot gerust in.
+Bij aankomst moest Vincent eerst de situatie verkennen en kijken hoeveel gevaarlijk en levensbedreigend ongedierte er op dat moment in de grot zat. Terloops vertelde hij nog eventjes dat alle spinnen in Panama giftig waren en dat de alligators best groot genoeg waren om een volwassen mens op te eten. Tot dan toe had zijn "psychologische behandeling" van mijn spinnenfobie nog niet bepaald een doorslaand effect. Vincent verdween dus in de grot. Zo'n tien minuten later kwam hij terug. Hij had ongeveer vijf grote spinnen en twee alligators gezien, die wel verder achter in de grot in het water lagen. Als we bij hem in de buurt bleven, zou hij ervoor zorgen dat we genoeg afstand hielden van de spinnen en alligators. Dan konden we de grot gerust in.
 
 Ik was inmiddels extreem zenuwachtig. Eigenlijk wilde ik ertussenuit knijpen en in geen geval mee naar binnen.
 Opgeven was voor Vincent echter geen optie. Hij pakte me zonder pardon bij de arm en zei dat ik me de hele tijd aan hem moest vasthouden. Hij zou me langs alle gevaren loodsen. Zo dicht naast Vincent voelde ik me inderdaad een beetje veiliger. Dus gingen we op weg de grot in. Vincent en ik gearmd als een oud echtpaar op een zondagswandeling, daarachter de rest van de crew, schichtig om zich heen kijkend. Ik was niet de enige die bang was voor spinnen. Er waren er nog twee.
@@ -84,7 +84,7 @@ Ik was behoorlijk trots op mezelf en benieuwd of mijn spinnenfobie door deze int
 
 ## Acht walvissen en een onverwachte waterfobie
 
-Na het succes van de jungletocht wilde ik Vincent nog charteren voor een tweede excursie. Ik wilde namelijk perse ook nog met walvissen zwemmen. We hadden daarvoor een bijzonder enthousiast clubje crewleden bij elkaar. In totaal waren we met z'n achten, mezelf meegerekend, en we wilden allemaal perse bij de walvissen het water in. Vincent regelde voor ons een boot met kapitein, die ons zo'n drie uur over de oceaan zou varen om walvissen te zoeken. Vincent zelf kon helaas niet mee, omdat hij net bezig was met een paar van zijn nogal ondoorzichtige zaakjes.
+Na het succes van de jungletocht wilde ik Vincent nog charteren voor een tweede excursie. Ik wilde namelijk perse ook nog met walvissen zwemmen. Ik zou die week daarna weer in Panama zijn. We hadden daarvoor een bijzonder enthousiast clubje crewleden bij elkaar. In totaal waren we met z'n achten, mezelf meegerekend, en we wilden allemaal perse bij de walvissen het water in. Vincent regelde voor ons een boot met kapitein, die ons zo'n drie uur over de oceaan zou varen om walvissen te zoeken. Vincent zelf kon helaas niet mee, omdat hij net bezig was met een paar van zijn nogal ondoorzichtige zaakjes.
 
 We gingen dus naar de haven, waar een veerboot ons naar een eiland bracht dat zo'n een tot anderhalf uur van Panama lag. Daar wachtte een kapitein met een motorboot op ons en nam ons mee de oceaan op.
 
@@ -134,9 +134,7 @@ Ik was in eerste instantie vooral blij dat ik weer vaste grond, of liever gezegd
 
 *Maar lieve hemel, wat een avontuur!*
 
-Vincent had me een junglebezoek met spinnen en alligators bezorgd en daarna ook nog een ontmoeting met acht bultruggen geregeld. Als dat geen afwisselend vakantieprogramma is! Ik spring in elk geval nooit meer zomaar het water in om met walvissen te zwemmen. Als ik me ooit nog eens aan zoiets waag, dan alleen met zwemvest en reddingslijn.
+Vincent had me een junglebezoek met spinnen en alligators bezorgd en daarna ook nog een ontmoeting met acht bultruggen geregeld. Als dat geen afwisselend *vakantieprogramma* is! Pardon. Het ging hier natuurlijk om werken. Een afwisselend *werkprogramma* dus. Ik spring in elk geval nooit meer zomaar het water in om met walvissen te zwemmen. Als ik me ooit nog eens aan zoiets waag, dan alleen met zwemvest en reddingslijn.
 
 En misschien eerst nog even een gesprekje met mijn persoonlijke therapeut Vincent.
 
-
-Ik heb trouwens net ontdekt dat Vincent Westmaas heet en inmiddels ook het project „Travelling AID" heeft opgezet, waarmee hij kinderen in nood in Panama ondersteunt. Uit de gestrande wereldreiziger is dus kennelijk ook nog een behoorlijk betrokken mens gegroeid.

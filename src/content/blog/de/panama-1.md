@@ -40,7 +40,7 @@ So begann mein Abenteuer auf der Langstrecke. Nicht als Ergebnis einer genialen 
 
 Und Panama war wieder einmal eine lustige Geschichte. Diesmal war es allerdings nicht mein eigener schlechtester Witz aller Zeiten, sondern der eines anderen. Nämlich der von Vincent.
 
-Hier geht es zum nächster Teil: [Ein Jump ins warme Wasser von Panama Teil 2](/blog/de/panama-2/)
+Hier geht es zum nächsten Teil: [Ein Jump ins warme Wasser von Panama Teil 2](/de/blog/panama-2/)
 
 <img src="/images/blog/panama-1/panama-1-2.png" alt="Panama Hut" style="max-width: 40%; margin: 1.5rem auto;" />
 
