@@ -41,4 +41,4 @@ Op mijn website vind je inmiddels onder andere mijn carrière, een uitgebreid ve
 
 Ik nodig je dan ook van harte uit om rond te kijken. En feedback vind ik geweldig! Wat vond je leuk om te lezen? Welk verhaal raakte je of zette je aan het denken? En misschien nog wel het belangrijkste: heb ik je ergens mee kunnen inspireren? Ik hoor het graag. Want een website bouwen kan ik inmiddels zelf, maar een beetje hulp bij het ontdekken wat lezers ervan vinden, is natuurlijk altijd welkom.
 
-<img src="/images/blog/my-website/my-website2.JPG" alt="Das neue IT-Büro" style="max-width: 40%; margin: 1.5rem auto;" />
+<img src="/images/blog/my-website/my-website2.webp" alt="Das neue IT-Büro" style="max-width: 40%; margin: 1.5rem auto;" />

@@ -44,4 +44,4 @@ Auf meiner Website findest du inzwischen unter anderem meinen Lebenslauf, eine a
 
 Ich lade dich deshalb herzlich ein, dich umzusehen. Und über Feedback freue ich mich riesig! Was hast du gern gelesen? Welche Geschichte hat dich berührt oder zum Nachdenken gebracht? Und vielleicht das Wichtigste: Konnte ich dich mit irgendetwas inspirieren? Ich freue mich, von dir zu hören. Denn eine Website bauen kann ich inzwischen selbst, aber ein bisschen Hilfe dabei, herauszufinden, was meine Leser davon halten, ist natürlich immer willkommen.
 
-<img src="/images/blog/my-website/my-website2.JPG" alt="Das neue IT-Büro" style="max-width: 40%; margin: 1.5rem auto;" />
+<img src="/images/blog/my-website/my-website2.webp" alt="Das neue IT-Büro" style="max-width: 40%; margin: 1.5rem auto;" />

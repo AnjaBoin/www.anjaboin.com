@@ -44,4 +44,4 @@ On my website you will now find, among other things, my career, a detailed story
 
 So I warmly invite you to have a look around. And I love feedback! What did you enjoy reading? Which story touched you or made you think? And perhaps most importantly: did I manage to inspire you in some way? I'd love to hear from you. Because building a website is something I can now do myself – but a little help finding out what readers think of it is always welcome.
 
-<img src="/images/blog/my-website/my-website2.JPG" alt="My new IT office" style="max-width: 40%; margin: 1.5rem auto;" />
+<img src="/images/blog/my-website/my-website2.webp" alt="My new IT office" style="max-width: 40%; margin: 1.5rem auto;" />

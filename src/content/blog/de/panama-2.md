@@ -2,7 +2,7 @@
 title: "Ein Jump ins warme Wasser von Panama Teil 2."
 description: "Der gestrandete Segler, ein Dschungeltherapeut und die Wale."
 pubDate: 2026-11-30
-image: "/images/blog/panama-2/panama-2-1.jpg"
+image: "/images/blog/panama-2/panama-2-1.webp"
 imageAlt: "Panama City."
 ---
 
@@ -33,7 +33,7 @@ Er sprach ein entzückende Sprache, die mit ein wenig Fantasie an Deutsch erinne
 
 Das war der Beginn einer ausgesprochen netten und erfolgreichen Zusammenarbeit. Ich mochte Vincent sofort. Er war witzig, originell und erzählte so unterhaltsam, wie er in Panama gestrandet war und sich dort ganz allein ein komfortables Leben aufgebaut hatte. Ich hätte ihm stundenlang zuhören können.
 
-<img src="/images/blog/panama-2/panama-2-3.jpg" alt="Isla Contadora" style="max-width: 80%; margin: 1.5rem auto;" />
+<img src="/images/blog/panama-2/panama-2-3.webp" alt="Isla Contadora" style="max-width: 80%; margin: 1.5rem auto;" />
 
 ## Vincent, der Dschungeltherapeut
 
@@ -67,7 +67,7 @@ Nach dem Erfolg des Dschungelausflugs wollte ich Vincent gleich für eine zweite
 
 Unser Ziel: *Wale finden.*
 
-<img src="/images/blog/panama-2/panama-2-2.jpg" alt="Wale" style="max-width: 80%; margin: 1.5rem auto;" />
+<img src="/images/blog/panama-2/panama-2-2.webp" alt="Wale" style="max-width: 80%; margin: 1.5rem auto;" />
 
 Wir fanden die Wale erstaunlich schnell. Nach ungefähr einer halben Stunde Fahrt entdeckten wir eine Gruppe von etwa acht jungen männlichen Buckelwalen. Sie wirkten verspielt. Der Kapitän erklärte, wir könnten ins Wasser gehen. Vielleicht würden die Wale mit uns spielen aber das müssten sie selbst entscheiden. Das klang doch vielversprechend. Ein bisschen wie eine Einladung zum gemeinsamen Spielen, nur dass die Gastgeber mehrere Tonnen wogen.
 

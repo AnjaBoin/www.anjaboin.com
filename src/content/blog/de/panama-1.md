@@ -2,7 +2,7 @@
 title: "Ein Jump ins warme Wasser von Panama Teil 1."
 description: "Die interne Politik der Lufthansa."
 pubDate: 2026-11-30
-image: "/images/blog/panama-1/panama-1-1.jpg"
+image: "/images/blog/panama-1/panama-1-1.webp"
 imageAlt: "Grenzarbeiter an einem Tisch."
 ---
 
@@ -42,5 +42,5 @@ Und Panama war wieder einmal eine lustige Geschichte. Diesmal war es allerdings 
 
 Hier geht es zum nächsten Teil: [Ein Jump ins warme Wasser von Panama Teil 2](/de/blog/panama-2/)
 
-<img src="/images/blog/panama-1/panama-1-2.png" alt="Panama Hut" style="max-width: 40%; margin: 1.5rem auto;" />
+<img src="/images/blog/panama-1/panama-1-2.webp" alt="Panama Hut" style="max-width: 40%; margin: 1.5rem auto;" />
 

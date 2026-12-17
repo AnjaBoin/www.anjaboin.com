@@ -2,7 +2,7 @@
 title: "Een Sprong in het diepe warme Water van Panama deel 2."
 description: "Vincent de gestrande zeiler en de walvissen."
 pubDate: 2026-11-24
-image: "/images/blog/panama-2/panama-2-1.jpg"
+image: "/images/blog/panama-2/panama-2-1.webp"
 imageAlt: "Panama City."
 ---
 
@@ -38,7 +38,7 @@ Dat deed hij echt geweldig. De ongerepte natuur van Panama, gecombineerd met het
 
 Daarbij was Vincent uitermate flexibel en ging hij in op de wensen van de crew. Als iemand iets bijzonders wilde beleven, vond Vincent meestal wel een manier. Hij was als het ware reisbureau, animator, avonturier en zakenman in één persoon. Alleen dat zeilen had hij inmiddels opgegeven.
 
-<img src="/images/blog/panama-2/panama-2-3.jpg" alt="Isla Contadora" style="max-width: 80%; margin: 1.5rem auto;" />
+<img src="/images/blog/panama-2/panama-2-3.webp" alt="Isla Contadora" style="max-width: 80%; margin: 1.5rem auto;" />
 
 ## Koeterwaals op slippers
 
@@ -90,7 +90,7 @@ We gingen dus naar de haven, waar een veerboot ons naar een eiland bracht dat zo
 
 Ons doel: *walvissen vinden.*
 
-<img src="/images/blog/panama-2/panama-2-2.jpg" alt="Walvis" style="max-width: 80%; margin: 1.5rem auto;" />
+<img src="/images/blog/panama-2/panama-2-2.webp" alt="Walvis" style="max-width: 80%; margin: 1.5rem auto;" />
 
 Dat ging verrassend snel. Na ongeveer een halfuur achter de dieren aan te zijn gevaren, vertelde de kapitein ons dat we nu het water in konden. Dichterbij kon hij met de boot niet komen. Het ging om een groep jonge mannelijke bultruggen, ongeveer acht dieren. Ze waren bijzonder speels en hadden kennelijk best belangstelling voor ons. Volgens onze kapitein wilden ze misschien zelfs met ons spelen. Of ze dat echt wilden, zouden ze echter zelf beslissen zodra wij in het water lagen.
 Dat klonk veelbelovend. Een beetje als een uitnodiging om samen te komen spelen, alleen wogen de gastheren een paar ton.

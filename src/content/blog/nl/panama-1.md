@@ -2,7 +2,7 @@
 title: "Een Sprong in het diepe warme Water van Panama deel 1."
 description: "De interne Politiek van Lufthansa."
 pubDate: 2026-11-24
-image: "/images/blog/panama-1/panama-1-1.jpg"
+image: "/images/blog/panama-1/panama-1-1.webp"
 imageAlt: "Vliegtuigen van Lufthansa."
 ---
 
@@ -42,4 +42,4 @@ En Panama was ook weer zo'n grappig verhaal. Alleen was het deze keer niet mijn 
 
 Hier is het volgende deel: [Een Jump in het warme water van Panama deel 2](/nl/blog/panama-2/)
 
-<img src="/images/blog/panama-1/panama-1-2.png" alt="Panama hoed" style="max-width: 40%; margin: 1.5rem auto;" />
+<img src="/images/blog/panama-1/panama-1-2.webp" alt="Panama hoed" style="max-width: 40%; margin: 1.5rem auto;" />
