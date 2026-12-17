@@ -1,7 +1,7 @@
 ---
 title: "Ein Jump ins warme Wasser von Panama Teil 1."
 description: "Die interne Politik der Lufthansa."
-pubDate: 2026-11-24
+pubDate: 2026-11-30
 image: "/images/blog/panama-1/panama-1-1.jpg"
 imageAlt: "Grenzarbeiter an einem Tisch."
 ---

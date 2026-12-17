@@ -1,7 +1,7 @@
 ---
 title: "Ein Jump ins warme Wasser von Panama Teil 2."
-description: "Der gestrandete Segler, und die Wale."
-pubDate: 2026-11-24
+description: "Der gestrandete Segler, ein Dschungeltherapeut und die Wale."
+pubDate: 2026-11-30
 image: "/images/blog/panama-2/panama-2-1.jpg"
 imageAlt: "Panama City."
 ---

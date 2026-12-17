@@ -1,0 +1,11 @@
+RewriteEngine On
+
+# Send visitors on the home page straight to their own language
+RewriteCond %{HTTP:Accept-Language} ^nl [NC]
+RewriteRule ^$ /nl/ [R=302,L]
+
+RewriteCond %{HTTP:Accept-Language} ^en [NC]
+RewriteRule ^$ /en/ [R=302,L]
+
+# Everyone else: German
+RewriteRule ^$ /de/ [R=301,L]
